@@ -1,0 +1,18 @@
+name: cookify_recipe_app
+description: Cookify – Your Smart Recipe App
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+  provider: ^6.0.1
+  image_picker: ^1.0.4
+  cupertino_icons: ^1.0.2
+  material: any
+
+assets:
+  - assets/placeholder.png
